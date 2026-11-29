@@ -542,6 +542,14 @@ export const MyEducation = [
     className: "md:col-span-2",
     thumbnail: "/pmas.png",
   },
+  {
+    id: 3,
+    title: "Advanced Synthetic Aperture Radar Analysis and AI Applications",
+    subtitle: "(29 Oct 2023 - 29 Dec 2023)",
+    desc: "Galaxy Space, Beijing, China",
+    className: "md:col-span-2",
+    thumbnail: "/galaxy.png",
+  },
 ];
 
 export const workExperience = [
