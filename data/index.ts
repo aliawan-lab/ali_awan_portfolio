@@ -544,7 +544,7 @@ export const MyEducation = [
   },
   {
     id: 3,
-    title: "Advanced Synthetic Aperture Radar Analysis and AI Applications",
+    title: "Advanced SAR Analysis and AI Applications",
     subtitle: "(29 Oct 2023 - 29 Dec 2023)",
     desc: "Galaxy Space, Beijing, China",
     className: "md:col-span-2",
