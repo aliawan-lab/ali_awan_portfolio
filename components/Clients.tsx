@@ -12,7 +12,7 @@ export function AnimatedTestimonialsDemo() {
         Endorsements from faculty supervisors at IGIS (NUST) and industry
         leadership in remote sensing, GeoAI, and mineral exploration.
       </p>
-      <AnimatedTestimonials testimonials={testimonials} autoplay />
+            <AnimatedTestimonials testimonials={testimonials} autoplay={false} />
     </section>
   );
 }
