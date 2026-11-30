@@ -377,13 +377,13 @@ export const testimonials = [
 
   {
     quote:
-      "I had the privilege of supervising Ali Awan during his Master’s research work. Collaborating with Ali Awan was rewarding, as his professionalism, responsiveness and dedication to research in machine learning (ANN) for landscape dynamics, along with his enthusiasm for remote sensing and GIS programming, make him an excellent addition to any team seeking rigorous analysis and innovation.",
-    name: "Dr. Javed Iqbal",
-    designation: "Professor & HoD RS/GIS",
-    institution: "IGIS · NUST Islamabad",
-    relationship: "MS Thesis Supervisor",
-    src: "/drjaved.png",
-    link: "https://igis.nust.edu.pk/faculty/javed-iqbal-1/",
+      "I had the opportunity to supervise Ali Awan during his Bachelor’s research work in Forest Monitoring. Throughout his research he demonstrated dedication, professionalism and a keen interest in forestry and environmental conservation. His enthusiasm for learning, research-oriented mindset and ability to approach scientific challenges with commitment and attention to detail were commendable. Ali’s passion for forest sciences, natural resource conservation and environmental monitoring makes him a promising professional. I am confident in his ability to contribute effectively to forestry and environmental sustainability initiatives.",
+    name: "Dr. Sabeeka Malik",
+    designation: "Professor Forestry & Agriculture",
+    institution: "PMAS-Arid University Rawalpindi",
+    relationship: "BS Report Supervisor",
+    src: "/msabeeka.png",
+    link: "https://new.uaar.edu.pk/fcfs/faculty_details.php?dept_id=11&fac_id=279/",
   },
   {
     quote:
