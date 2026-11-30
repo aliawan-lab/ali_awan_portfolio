@@ -377,7 +377,7 @@ export const testimonials = [
 
   {
     quote:
-      "I had the opportunity to supervise Ali Awan during his Bachelor’s research work in Forest Monitoring. Throughout his research he demonstrated dedication, professionalism and a keen interest in forestry and environmental conservation. His enthusiasm for learning, research-oriented mindset and ability to approach scientific challenges with commitment and attention to detail were commendable. Ali’s passion for forest sciences, natural resource conservation and environmental monitoring makes him a promising professional. I am confident in his ability to contribute effectively to forestry and environmental sustainability initiatives.",
+      "I had the opportunity to supervise Ali Awan during his Bachelor’s research in Forest Monitoring. He demonstrated professionalism, dedication and a strong interest in forestry and environmental conservation. His research-oriented mindset and enthusiasm for forest assessment and natural resource management were commendable. I am confident that his knowledge and commitment will make him a valuable contributor to the field of forestry and environmental sustainability.",
     name: "Dr. Sabeeka Malik",
     designation: "Professor Forestry & Agriculture",
     institution: "PMAS-Arid University Rawalpindi",
