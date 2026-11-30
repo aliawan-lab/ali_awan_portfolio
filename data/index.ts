@@ -417,16 +417,6 @@ export const testimonials = [
   },
   {
     quote:
-      "Teaching Muhammad Ali Awan in Natural Hazards and Disaster Management was rewarding, as his strong analytical skills, curiosity, and expertise in geology, GIS, and remote sensing enabled him to excel in hazard assessment and risk management, making him a strong candidate for roles in resilience planning and disaster mitigation.",
-    name: "Dr. Salman Atif",
-    designation: "Associate Professor",
-    institution: "IGIS · NUST Islamabad",
-    relationship: "Natural Hazards Professor",
-    src: "/drSalman.png",
-    link: "https://igis.nust.edu.pk/faculty/salman-atif/",
-  },
-  {
-    quote:
       "I have known Mr. Muhammad Ali Awan for over two years in a professional capacity during which he provided GIS and geospatial support for Environmental Impact Assessment (EIA) studies and environmental planning. He demonstrated strong technical proficiency in geospatial data integration, environmental constraint mapping and impact assessment. His ability to transform complex spatial information into clear maps and meaningful analytical outputs supported environmental evaluations and infrastructure planning. He has consistently shown technical competence, dedication and professionalism and I am confident he will continue to excel in his career.",
     name: "Amir Zaman",
     designation: "Environmental Manager",
