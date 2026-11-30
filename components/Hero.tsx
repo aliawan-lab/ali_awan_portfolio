@@ -45,10 +45,10 @@ const Hero = () => {
 
             <TextGenerateEffect
               words="Turning Spatial Data into Strategic Insights"
-              className="text-center lg:text-left text-[34px] sm:text-5xl lg:text-[52px] leading-tight"
+                            className="text-center lg:text-left text-[34px] sm:text-5xl lg:text-[52px] leading-tight [&_span]:!text-white"
             />
 
-            <p className="text-center lg:text-left md:tracking-wider mb-6 text-sm md:text-lg text-white-100 max-w-2xl">
+                        <p className="text-center lg:text-left md:tracking-wider mb-6 text-sm md:text-lg text-white max-w-2xl">
               	Strong Foundation in GIS, Remote Sensing, GIS-CAD-BIM Integration,
 		Spatial Data Science, Infrastructure & Utility Mapping, 
 		Geodatabase Development and Geospatial Analysis.
