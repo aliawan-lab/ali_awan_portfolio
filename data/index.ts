@@ -416,7 +416,7 @@ export const testimonials = [
   },
   {
     quote:
-      "I have known Mr. Muhammad Ali Awan for over two years in a professional capacity during which he provided GIS and geospatial support for Environmental Impact Assessment (EIA) studies and environmental planning. He demonstrated strong technical proficiency in integrating geospatial datasets, identifying environmental constraints, evaluating potential impacts and supporting infrastructure planning through GIS-based analysis. His ability to translate complex spatial information into clear and meaningful maps and analytical outputs contributed significantly to environmental assessments and project decision-making. I have found him to be technically capable, dedicated and professional and I am confident he will continue to excel in his career.",
+      "I have known Mr. Muhammad Ali Awan for over two years in a professional capacity during which he provided GIS and geospatial support for Environmental Impact Assessment (EIA) studies and environmental planning. He demonstrated strong technical proficiency in geospatial data integration, environmental constraint mapping and impact assessment. His ability to transform complex spatial information into clear maps and meaningful analytical outputs supported environmental evaluations and infrastructure planning. He has consistently shown technical competence, dedication and professionalism and I am confident he will continue to excel in his career.",
     name: "Amir Zaman",
     designation: "Environmental Manager",
     institution: "Leaf Global - Jeddah KSA",
