@@ -376,7 +376,7 @@ export const projects = [
 export const testimonials = [
   {
     quote:
-      "Collaborating with Muhammad Ali Awan was rewarding, as his professionalism, responsiveness, and dedication to research in machine learning for landscape dynamics, along with his enthusiasm for remote sensing and GIS programming, make him an excellent addition to any team seeking rigorous analysis and innovation.",
+      "I had the privilege of supervising Ali Awan during his Master’s research work. Collaborating with Ali Awan was rewarding, as his professionalism, responsiveness and dedication to research in machine learning (ANN) for landscape dynamics, along with his enthusiasm for remote sensing and GIS programming, make him an excellent addition to any team seeking rigorous analysis and innovation.",
     name: "Dr. Javed Iqbal",
     designation: "Professor & HoD RS/GIS",
     institution: "IGIS · NUST Islamabad",
@@ -386,7 +386,7 @@ export const testimonials = [
   },
   {
     quote:
-      "Having taught Muhammad Ali Awan in Advanced Remote Sensing and Urban Remote Sensing, and co-supervised his research, I saw firsthand his exceptional analytical abilities and dedication. His technical skills in image processing and urban analysis were impressive, and he consistently demonstrated a strong commitment to producing high-quality work. Ahtsham would be a valuable asset to any research or professional team.",
+      "Having taught Ali Awan in Advanced Remote Sensing and Urban Remote Sensing and co-supervised his research, I saw firsthand his exceptional analytical abilities and dedication. His technical skills in image processing and urban analysis were impressive, and he consistently demonstrated a strong commitment to producing high-quality work. Ali Awan would be a valuable asset to any research or professional team.",
     name: "Dr. Ejaz Hussain",
     designation: "Associate Dean & Professor",
     institution: "IGIS · NUST Islamabad",
@@ -396,7 +396,7 @@ export const testimonials = [
   },
   {
     quote:
-      "I had the pleasure of teaching Muhammad Ali Awan during his Master's studies, where his aptitude for Advanced Programming, Geodatabases, and Web GIS, combined with his critical thinking and practical application of complex concepts, set him apart as a top student. His drive to innovate in geospatial fields will make him a valuable asset in any professional or academic setting.",
+      "I had the pleasure of teaching Ali Awan during his Master's studies, where his aptitude for Advanced Programming, Geodatabases, and Web GIS, combined with his critical thinking and practical application of complex concepts, set him apart as a top student. His drive to innovate in geospatial fields will make him a valuable asset in any professional or academic setting.",
     name: "Dr. Ali Tahir",
     designation: "Associate Professor & HoD",
     institution: "IGIS · NUST Islamabad",
@@ -416,13 +416,13 @@ export const testimonials = [
   },
   {
     quote:
-      "I have known Mr. Ahtsham for the last 8 years in the capacity of his instructor in Economic Geology and Field Excursions. Ahtsham's work in the field of geology and remote sensing, particularly in mineral exploration and geospatial data analysis, has been impressive. His ability to integrate advanced technologies and methodologies into his research has set him apart as a leader in the field, and I have no doubt that he will continue to excel in his future endeavors.",
-    name: "Syed Nohman Gilani",
-    designation: "Chief Geologist",
-    institution: "Chinar Group of Companies",
-    relationship: "Industry Supervisor & Field Instructor",
-    src: "/nom.png",
-    link: "https://www.linkedin.com/in/syed-nohman-gilani-260b20246/",
+      "I have known Mr. Muhammad Ali Awan for over two years in a professional capacity during which he provided GIS and geospatial support for Environmental Impact Assessment (EIA) studies and environmental planning. He demonstrated strong technical proficiency in integrating geospatial datasets, identifying environmental constraints, evaluating potential impacts and supporting infrastructure planning through GIS-based analysis. His ability to translate complex spatial information into clear and meaningful maps and analytical outputs contributed significantly to environmental assessments and project decision-making. I have found him to be technically capable, dedicated and professional and I am confident he will continue to excel in his career.",
+    name: "Amir Zaman",
+    designation: "Environmental Manager",
+    institution: "Leaf Global - Jeddah KSA",
+    relationship: "GIS-Based Environmental Assessment",
+    src: "/amir.png",
+    link: "https://www.linkedin.com/in/sardar-aamir-zaman-renvp-552714223/",
   },
 ];
 
