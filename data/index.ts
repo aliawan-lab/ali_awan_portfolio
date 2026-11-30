@@ -377,7 +377,7 @@ export const testimonials = [
 
   {
     quote:
-      "I had the opportunity to supervise Ali Awan during his Bachelor’s research in Forest Monitoring. He demonstrated professionalism, dedication and a strong interest in forestry and environmental conservation. His research-oriented mindset and enthusiasm for forest assessment and natural resource management were commendable. I am confident that his knowledge and commitment will make him a valuable contributor to the field of forestry and environmental sustainability.",
+      "I supervised Muhammad Ali Awan during his Bachelor’s research in Forest Monitoring. He demonstrated professionalism, dedication and a strong interest in forestry and environmental conservation. His research-oriented mindset and enthusiasm for forest assessment and natural resource management were commendable. I am confident that his knowledge and commitment will make him a valuable contributor to the field of forestry and environmental sustainability.",
     name: "Dr. Sabeeka Malik",
     designation: "Professor Forestry & Agriculture",
     institution: "PMAS-Arid University Rawalpindi",
@@ -387,7 +387,7 @@ export const testimonials = [
   },
   {
     quote:
-      "I had the privilege of supervising Ali Awan during his Master’s research work. Collaborating with Ali Awan was rewarding, as his professionalism, responsiveness and dedication to research in machine learning (ANN) for landscape dynamics, along with his enthusiasm for remote sensing and GIS programming, make him an excellent addition to any team seeking rigorous analysis and innovation.",
+      "I had the privilege of supervising Muhammad Ali Awan during his Master’s research work. Collaborating with Ali Awan was rewarding, as his professionalism, responsiveness and dedication to research in machine learning (ANN) for landscape dynamics, along with his enthusiasm for remote sensing and GIS programming, make him an excellent addition to any team seeking rigorous analysis and innovation.",
     name: "Dr. Javed Iqbal",
     designation: "Professor & HoD RS/GIS",
     institution: "IGIS · NUST Islamabad",
@@ -397,7 +397,7 @@ export const testimonials = [
   },
   {
     quote:
-      "Having taught Ali Awan in Advanced Remote Sensing and Urban Remote Sensing and co-supervised his research, I saw firsthand his exceptional analytical abilities and dedication. His technical skills in image processing and urban analysis were impressive, and he consistently demonstrated a strong commitment to producing high-quality work. Ali Awan would be a valuable asset to any research or professional team.",
+      "Having taught Muhammad Ali Awan in Advanced Remote Sensing and Urban Remote Sensing and co-supervised his research, I saw firsthand his exceptional analytical abilities and dedication. His technical skills in image processing and urban analysis were impressive, and he consistently demonstrated a strong commitment to producing high-quality work. Ali Awan would be a valuable asset to any research or professional team.",
     name: "Dr. Ejaz Hussain",
     designation: "Associate Dean & Professor",
     institution: "IGIS · NUST Islamabad",
@@ -407,7 +407,7 @@ export const testimonials = [
   },
   {
     quote:
-      "I had the pleasure of teaching Ali Awan during his Master's studies, where his aptitude for Advanced Programming, Geodatabases, and Web GIS, combined with his critical thinking and practical application of complex concepts, set him apart as a top student. His drive to innovate in geospatial fields will make him a valuable asset in any professional or academic setting.",
+      "I had the pleasure of teaching Muhammad Ali Awan during his Master's studies, where his aptitude for Advanced Programming, Geodatabases, and Web GIS, combined with his critical thinking and practical application of complex concepts, set him apart as a top student. His drive to innovate in geospatial fields will make him a valuable asset in any professional or academic setting.",
     name: "Dr. Ali Tahir",
     designation: "Associate Professor & HoD",
     institution: "IGIS · NUST Islamabad",
