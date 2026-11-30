@@ -383,7 +383,7 @@ export const testimonials = [
     institution: "PMAS-Arid University Rawalpindi",
     relationship: "BS Report Supervisor",
     src: "/msabeeka.png",
-    link: "https://new.uaar.edu.pk/fcfs/faculty_details.php?dept_id=11&fac_id=279/",
+    link: "https://new.uaar.edu.pk/fcfs/faculty_details.php?dept_id=11&fac_id=279",
   },
   {
     quote:
