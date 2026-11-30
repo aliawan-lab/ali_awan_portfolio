@@ -374,6 +374,17 @@ export const projects = [
 ];
 
 export const testimonials = [
+
+  {
+    quote:
+      "I had the privilege of supervising Ali Awan during his Master’s research work. Collaborating with Ali Awan was rewarding, as his professionalism, responsiveness and dedication to research in machine learning (ANN) for landscape dynamics, along with his enthusiasm for remote sensing and GIS programming, make him an excellent addition to any team seeking rigorous analysis and innovation.",
+    name: "Dr. Javed Iqbal",
+    designation: "Professor & HoD RS/GIS",
+    institution: "IGIS · NUST Islamabad",
+    relationship: "MS Thesis Supervisor",
+    src: "/drjaved.png",
+    link: "https://igis.nust.edu.pk/faculty/javed-iqbal-1/",
+  },
   {
     quote:
       "I had the privilege of supervising Ali Awan during his Master’s research work. Collaborating with Ali Awan was rewarding, as his professionalism, responsiveness and dedication to research in machine learning (ANN) for landscape dynamics, along with his enthusiasm for remote sensing and GIS programming, make him an excellent addition to any team seeking rigorous analysis and innovation.",
