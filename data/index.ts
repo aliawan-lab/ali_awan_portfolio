@@ -595,24 +595,24 @@ export const socialMedia = [
     id: 1,
     name: "GitHub",
     img: "/git.svg",
-    link: "https://github.com/ahtshammustafa",
+    link: "https://github.com/aliawan-lab",
   },
   {
     id: 2,
     name: "X (Twitter)",
     img: "/twit.svg",
-    link: "https://x.com/AhtshamMustafa9",
+    link: "https://x.com/bc03f7b269d147f?s=11&t=7jhpUivqoOLT0mNXQlqZDg",
   },
   {
     id: 3,
     name: "LinkedIn",
     img: "/link.svg",
-    link: "https://www.linkedin.com/in/aawan1/",
+    link: "https://www.linkedin.com/in/muhammad-ali-awan-546960222",
   },
   {
     id: 4,
     name: "YouTube",
     img: "/yt.svg",
-    link: "https://www.youtube.com/channel/UCiLHDf1Bzj7nxHHDbgJlcng",
+    //link: "https://www.youtube.com/channel/UCiLHDf1Bzj7nxHHDbgJlcng",
   },
 ];
