@@ -421,7 +421,7 @@ export const testimonials = [
     name: "Amir Zaman",
     designation: "Environmental Manager",
     institution: "Leaf Global - Jeddah KSA",
-    relationship: "GIS-Based Environmental Assessment",
+    relationship: "Resident Engineer / Environmental Manager",
     src: "/amir.png",
     link: "https://www.linkedin.com/in/sardar-aamir-zaman-renvp-552714223/",
   },
