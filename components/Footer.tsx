@@ -8,12 +8,12 @@ const Footer = () => {
     <footer className="w-full pb-10 mb-[100px] md:mb-5" id="contact">
       <div className="flex flex-col items-center">
         <h1 className="heading lg:max-w-[45vw]">
-        Are you ready to embark on a <span className="text-purple">collaborative</span> research journey?
+         <span className="text-purple">Looking for smarter geospatial solutions? Let's work together to make a difference.</span> 
         </h1>
         <p className="text-white-200 md:mt-10 my-5 text-center">
         Connect with me today, and let’s explore how we can support each other in reaching our goals.
         </p>
-        <a href="mailto:ahtshamm214@gmail.com">
+        <a href="mailto:maliawan.gis@gmail.com">
           <MagicButton
             title="Let's get in touch"
             icon={<FaLocationArrow />}
