@@ -168,7 +168,7 @@ export const projects = [
       "Artificial Neural Network (ANN) through the MOLUSCE plugin to predict future LULC patterns for 2030 and assess potential forest-cover changes..",
     ],
     img: "/projs/senfloods.png",
-    iconLists: ["/ArcGIS-Pro.png"],
+    iconLists: ["/forest.png"],
     link: "https://storymaps.arcgis.com/stories/1c7e6b4d07724fd98a2ef9a397613519",
     linkLabel: "View ArcGIS Story Map",
   },
