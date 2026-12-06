@@ -286,7 +286,7 @@ export const projects = [
     ],
     img: "/floods.jpg",
     iconLists: ["/ArcGIS-Pro.png", "/gee.png", "/python.png"],
-    link: "https://github.com/ahtshammustafa/GoogleEarthEngine",
+    link: "https://github.com/aliawan-lab/FLOOD-HAZARD",
     linkLabel: "View Repository",
   },
   {
