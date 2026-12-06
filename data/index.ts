@@ -187,7 +187,7 @@ export const projects = [
     img: "/projs/lst.png",
     iconLists: ["/ArcGIS-Pro.png",  "/qgis.png"],
   },
-  {
+  /*{
     id: 5,
     title: "Deriving 10-Meter Land Surface Temperature",
     des: "Downscaled thermal imagery to 10m spatial resolution by fusing Sentinel-2 optical bands, SRTM elevation derivatives, and Landsat thermal data in Google Earth Engine.",
@@ -201,10 +201,10 @@ export const projects = [
     ],
     img: "/lst.jpg",
     iconLists: ["/ArcGIS-Pro.png", "/gee.png"],
-    link: "https://github.com/ahtshammustafa/GoogleEarthEngine/blob/main/lst10m",
+    link: "https://github.com/",
     linkLabel: "View GEE Code on GitHub",
   },
-  
+  */
   {
     id: 13,
     title: "Badswat Glacier Debris Flow Hazard Assessment",
@@ -238,7 +238,7 @@ export const projects = [
     link: "/NovemberUpdated.pdf",
     linkLabel: "Read Research Paper (PDF)",
   },
-  {
+  /*{
     id: 6,
     title: "Drought Mapping using Vegetation Condition Index",
     des: "Multi-temporal agricultural and meteorological drought severity assessment using Vegetation Condition Index (VCI) pipelines in Google Earth Engine and ArcGIS Pro.",
@@ -255,6 +255,7 @@ export const projects = [
     link: "https://github.com/ahtshammustafa/GoogleEarthEngine/blob/main/droughtMapping",
     linkLabel: "View GEE Code on GitHub",
   },
+  */
   //{
     //id: 3,
    // title: "Efficient Mapping of Flood Hazards via UAV & Aerial Imaging",
