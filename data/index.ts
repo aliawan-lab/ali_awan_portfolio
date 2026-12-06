@@ -186,8 +186,6 @@ export const projects = [
     ],
     img: "/projs/lst.png",
     iconLists: ["/ArcGIS-Pro.png", "/gee.png", "/python.png"],
-    link: "https://code.earthengine.google.com/?accept_repo=users/ahtshamm214/lulc",
-    linkLabel: "Open in Earth Engine",
   },
   {
     id: 5,
