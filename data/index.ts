@@ -128,7 +128,7 @@ export const projects = [
     des: "Evaluated vulnerability across coastal areas, communities, and critical infrastructure along the Indus River Delta using hydrodynamic simulation and multi-criteria spatial analysis.",
     category: "Hydrology & Hazards" as ProjectCategory,
     featured: true,
-    metrics: ["Indus River Delta", "HEC-RAS 2D", "Coastal Vulnerability"],
+    metrics: ["Grouped Project", "HEC-RAS 2D", "Coastal Vulnerability"],
     highlights: [
       "Simulated extreme storm surge and sea-level rise inundation scenarios across the Indus River Delta using 2D hydrodynamic modeling.",
       "Quantified exposure of coastal settlements, agricultural land, and critical infrastructure using multi-temporal satellite imagery.",
@@ -204,22 +204,7 @@ export const projects = [
     link: "https://github.com/ahtshammustafa/GoogleEarthEngine/blob/main/lst10m",
     linkLabel: "View GEE Code on GitHub",
   },
-  {
-    id: 10,
-    title: "Mangla Watershed Runoff & AMC Modeling",
-    des: "Developed a Google Earth Engine algorithm fusing MODIS LULC and USDA soil data to automate AMC maps and SCS-CN hydrological modeling for 2005-2015 runoff, validating CHIRPS, GPM, and TRMM outputs against ground metrics (CHIRPS reaching up to 90% accuracy).",
-    category: "Hydrology & Hazards" as ProjectCategory,
-    featured: false,
-    metrics: ["90% CHIRPS Accuracy", "SCS-CN Hydrology", "MODIS + GPM / TRMM"],
-    highlights: [
-      "Automated Antecedent Moisture Condition (AMC I, II, III) and SCS Curve Number (CN) runoff estimation in Google Earth Engine (2005–2015).",
-      "Fused MODIS land cover with hydrologic soil group datasets across the transboundary Mangla Dam watershed.",
-      "Validated satellite precipitation products (CHIRPS, GPM, TRMM) against in-situ gauge stations, with CHIRPS achieving up to 90% agreement.",
-    ],
-    img: "/projs/mangla.png",
-    iconLists: ["/gee.png", "/python.png"],
-    link: "",
-  },
+  
   {
     id: 13,
     title: "Badswat Glacier Debris Flow Hazard Assessment",
