@@ -93,17 +93,18 @@ export const projects = [
   {
     id: 12,
     title: "Pakistan Flood Monitoring Dashboard",
-    des: "Led development of a full-stack flood monitoring dashboard using React, Leaflet.js, and Node.js to ingest real-time WAPDA telemetry and automate Sentinel-1 SAR processing, with PostgreSQL/PostGIS and GeoServer pipelines streaming live discharge analytics and emergency alerts.",
+    des: "Contributed as a Database Administrator to a full-stack flood monitoring platform by managing PostgreSQL/PostGIS spatial databases supporting real-time WAPDA river telemetry and Sentinel-1 SAR flood extent data..",
     category: "Web GIS & Spatial Modeling" as ProjectCategory,
     featured: true,
-    metrics: ["Real-Time WAPDA Telemetry", "PostGIS + GeoServer", "Automated SAR"],
+    metrics: ["Database Administration", "PostGIS + GeoServer", "WAPDA Telemetry"],
     highlights: [
-      "Engineered an operational full-stack Web GIS platform with React, Leaflet.js, and Node.js for national flood situational awareness.",
-      "Automated ingestion of live river gauge discharge telemetry alongside near-real-time Sentinel-1 SAR flood extent layers.",
-      "Configured PostgreSQL/PostGIS spatial databases and GeoServer WMS/WFS services for low-latency vector/raster streaming and threshold-based alerts.",
+      "Managed PostgreSQL/PostGIS databases for storing, organizing and maintaining geospatial datasets and real-time flood monitoring information..",
+      "Designed and maintained spatial database schemas, tables, spatial indexes and queries to support efficient geospatial data retrieval and analysis.",
+      "Integrated WAPDA river gauge telemetry and Sentinel-1 SAR flood extent datasets into spatial database workflows..",
+      "Maintained database performance, data consistency and reliable access to spatial information for flood monitoring and emergency response",
     ],
     img: "/projs/flood-dashboard.png",
-    iconLists: ["/re.svg", "/l.png", "/geoserver.png"],
+    iconLists: ["/ArcGIS-Pro.png", "/geoserver.png"],
     link: "",
   },
   {
@@ -221,6 +222,7 @@ export const projects = [
     iconLists: ["/ras.png", "/ramms.webp"],
     link: "",
   },
+  /*
   {
     id: 4,
     title: "Delimitation of Electoral Boundaries",
@@ -238,6 +240,7 @@ export const projects = [
     link: "/NovemberUpdated.pdf",
     linkLabel: "Read Research Paper (PDF)",
   },
+  */
   /*{
     id: 6,
     title: "Drought Mapping using Vegetation Condition Index",
