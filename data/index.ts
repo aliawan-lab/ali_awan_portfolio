@@ -175,17 +175,17 @@ export const projects = [
   {
     id: 2,
     title: "Comparison of Machine Learning Classifiers",
-    des: "Assessed landscape dynamics and their impact on Land Surface Temperature, topography, and socio-economic variables using supervised machine learning classifiers in Google Earth Engine.",
+    des: "Assessed multi-temporal landscape dynamics and their relationships with Land Surface Temperature (LST), topography and socio-economic growth indicators using remote sensing and GIS-based machine learning techniques in ArcGIS Pro.",
     category: "GeoAI & Deep Learning" as ProjectCategory,
     featured: false,
-    metrics: ["RF · SVM · CART", "LULC & LST Dynamics", "Google Earth Engine"],
+    metrics: ["· SVM ", "LULC & LST Dynamics",],
     highlights: [
-      "Benchmarked Random Forest, Support Vector Machine, and CART classifiers for multi-temporal Land Use / Land Cover mapping in GEE.",
-      "Evaluated accuracy metrics (Overall Accuracy, Kappa coefficient, F1-score) across heterogeneous topographic zones.",
-      "Linked LULC transitions with surface urban heat island intensity and socio-economic growth indicators.",
+      "Applied Random Trees and Support Vector Machine (SVM) classifiers for multi-temporal Land Use / Land Cover (LULC) mapping.",
+      "Investigated relationships between urban expansion and Surface Urban Heat Island (SUHI) intensity.",
+      "Evaluated classification accuracy using Overall Accuracy, Kappa coefficient.",
     ],
     img: "/projs/lst.png",
-    iconLists: ["/ArcGIS-Pro.png", "/gee.png", "/python.png"],
+    iconLists: ["/ArcGIS-Pro.png",  "/qgis.png"],
   },
   {
     id: 5,
