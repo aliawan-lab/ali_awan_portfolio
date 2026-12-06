@@ -89,23 +89,7 @@ export const projectCategories: ProjectCategory[] = [
 ];
 
 export const projects = [
-  {
-    id: 7,
-    title: "SAR-Optical Flood Segmentation Framework - 2025 Pakistan Floods",
-    des: "A pixel-level flood segmentation architecture combining U-Net decoders with ResNet-50, DenseNet-121, and EfficientNet-B0 encoders, fusing Sentinel-1 SAR, Sentinel-2 optical imagery, and DEM-derived hydrogeomorphological indices (slope, TWI, HAND), aligned to the Sen1Floods11 benchmark.",
-    category: "GeoAI & Deep Learning" as ProjectCategory,
-    featured: true,
-    metrics: ["Sentinel-1 SAR + S2", "U-Net / ResNet-50", "Sen1Floods11"],
-    highlights: [
-      "Architected a multi-modal deep learning pipeline fusing all-weather C-band Sentinel-1 SAR backscatter (VV/VH) with multispectral Sentinel-2 optical bands.",
-      "Integrated topographic conditioning factors—Slope, Topographic Wetness Index (TWI), and Height Above Nearest Drainage (HAND)—to eliminate terrain shadow false positives.",
-      "Benchmarked U-Net decoders paired with ResNet-50, DenseNet-121, and EfficientNet-B0 backbones aligned to the global Sen1Floods11 standard.",
-    ],
-    img: "/projs/sarfloods.png",
-    iconLists: ["/python.png", "/gee.png"],
-    link: "https://github.com/ahtshammustafa",
-    linkLabel: "View GitHub Profile",
-  },
+  
   {
     id: 12,
     title: "Pakistan Flood Monitoring Dashboard",
