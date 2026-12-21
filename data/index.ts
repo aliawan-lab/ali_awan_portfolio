@@ -527,8 +527,8 @@ export const MyEducation = [
 export const workExperience = [
   {
     id: 1,
-    title: "GIS-CAD Specialist ",
-    subtitle: "Hanmi Global MENA – Riyadh, Saudi Arabia\n(October 2026 - Present)",
+    title: "GIS Manager ",
+    subtitle: "Hanmi Global MENA – Riyadh, Saudi Arabia\n(September 2026 - Present)",
     desc: "Developing and Managing GIS database design, enterprise geodatabases and spatial data management for engineering and infrastructure projects. Delivering engineering, topographical, thematic and infrastructure mapping to support planning, design, construction and project monitoring. Integrating CAD–GIS and BIM–GIS data while maintaining coordinate accuracy, georeferencing, geometry and attribute integrity. Performing GIS data quality control and validation of contractor submissions while coordinating with clients, survey teams and engineering departments to ensure data compliance, resolve discrepancies and meet project standards. Producing standardized GIS deliverables, optimized spatial datasets and professional map visualizations aligned with client requirements and project objectives.",
     className: "md:col-span-2",
     thumbnail: "/hanmi.png",
