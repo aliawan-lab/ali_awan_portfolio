@@ -67,7 +67,7 @@ const locations: Site[] = [
     lat: 24.7114,
     lng: 46.6744,
     category: "Career & Academic",
-    desc: "GIS-CAD Specialist (1 Oct 2026 - Present)",
+    desc: "GIS Manager (September 2026 - Present)",
   },
 
   // ---------------- Research (2) ----------------
