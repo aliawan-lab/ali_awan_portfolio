@@ -11,9 +11,14 @@ const Education = () => {
       </h1>
 
       <div className="w-full mt-12 grid lg:grid-cols-4 grid-cols-1 gap-10">
-        {MyEducation.map((card) => (
+        {MyEducation.map((card, index) => (
           <Button
             key={card.id}
+                        containerClassName={
+              index === MyEducation.length - 1 && MyEducation.length % 2 === 1
+                ? "lg:col-start-2"
+                : ""
+            }
             duration={12000 + card.id * 2500}
             borderRadius="1.75rem"
             style={{
