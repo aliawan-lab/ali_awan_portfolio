@@ -2,10 +2,10 @@ export const navItems = [
   { name: "About", link: "#about" },
   { name: "Experience", link: "#experience" },
   { name: "Skills", link: "#skills" },
-  { name: "Fieldwork", link: "#locations" },
+  { name: "Trajectory", link: "#locations" },
   { name: "Education", link: "#education" },
   { name: "Projects", link: "#projects" },
-  { name: "Referees", link: "#testimonials" },
+  { name: "Endorsements", link: "#testimonials" },
   { name: "Contact", link: "#contact" },
 ];
 
