@@ -93,14 +93,14 @@ export const projects = [
   {
     id: 12,
     title: "Pakistan Flood Monitoring Dashboard",
-    des: "Contributed as a Database Administrator to a full-stack flood monitoring platform by managing PostgreSQL/PostGIS spatial databases supporting real-time WAPDA river telemetry and Sentinel-1 SAR flood extent data..",
+    des: "Contributed as a Database Administrator to a full-stack flood monitoring platform by managing PostgreSQL/PostGIS spatial databases supporting real-time WAPDA river telemetry and Sentinel-1 SAR data.",
     category: "Web GIS & Spatial Modeling" as ProjectCategory,
     featured: true,
     metrics: ["Database Administration", "PostGIS + GeoServer", "WAPDA Telemetry"],
     highlights: [
-      "Managed PostgreSQL/PostGIS databases for storing, organizing and maintaining geospatial datasets and real-time flood monitoring information..",
+      "Managed PostgreSQL/PostGIS databases for storing, organizing and maintaining geospatial datasets and real-time flood monitoring information.",
       "Designed and maintained spatial database schemas, tables, spatial indexes and queries to support efficient geospatial data retrieval and analysis.",
-      "Integrated WAPDA river gauge telemetry and Sentinel-1 SAR flood extent datasets into spatial database workflows..",
+      "Integrated WAPDA river gauge telemetry and Sentinel-1 SAR flood extent datasets into spatial database workflows.",
       "Maintained database performance, data consistency and reliable access to spatial information for flood monitoring and emergency response",
     ],
     img: "/projs/flood-dashboard.png",

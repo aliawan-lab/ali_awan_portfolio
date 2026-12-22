@@ -28,7 +28,7 @@ const Approach = () => {
         <Card
           title="Environmental Assessment  & Forest Management  "
           icon={<AceternityIcon order="Environment (Forestry)" />}
-          des="GIS-based EIA, Forest Cover Estimation, Predictive LULC Modelling, Topographic Analysis, Site Suitability Analysis, Natural Hazard Mapping ."
+          des="GIS-based EIA, Forest Cover Estimation, Predictive LULC Modelling, Topographic Analysis, Site Suitability Analysis, Natural Hazard Mapping."
         >
           <CanvasRevealEffect
             animationSpeed={5.1}
