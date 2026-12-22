@@ -9,7 +9,7 @@ const Approach = () => {
   return (
     <section className="w-full py-20">
       <h1 className="heading">
-         <span className="text-purple">Professional Interests</span>
+         <span className="text-purple">What I Do</span>
       </h1>
       {/* remove bg-white dark:bg-black */}
       <div className="my-20 flex flex-col lg:flex-row items-center justify-center w-full gap-4">
