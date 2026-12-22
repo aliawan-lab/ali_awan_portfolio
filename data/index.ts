@@ -568,22 +568,22 @@ export const socialMedia = [
     img: "/git.svg",
     link: "https://github.com/aliawan-lab",
   },
-  {
+  /*{
     id: 2,
     name: "X (Twitter)",
     img: "/twit.svg",
     link: "https://x.com/bc03f7b269d147f?s=11&t=7jhpUivqoOLT0mNXQlqZDg",
-  },
+  },*/
   {
     id: 3,
     name: "LinkedIn",
     img: "/link.svg",
     link: "https://www.linkedin.com/in/muhammad-ali-awan-546960222",
   },
-  {
+  /*{
     id: 4,
     name: "YouTube",
     img: "/yt.svg",
     //link: "https://www.youtube.com/channel/UCiLHDf1Bzj7nxHHDbgJlcng",
-  },
+  },*/
 ];
