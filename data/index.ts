@@ -511,6 +511,14 @@ export const companies = [
 
 export const MyEducation = [
   {
+    id: 3,
+    title: "Advanced SAR Analysis and AI Applications",
+    subtitle: "(29 Oct 2023 - 29 Dec 2023)",
+    desc: "Galaxy Space, Beijing, China",
+    className: "md:col-span-2",
+    thumbnail: "/galaxy.png",
+  },
+  {
     id: 1,
     title: "MS Remote Sensing and GIS",
     subtitle: "(2020 - 2022)",
@@ -525,14 +533,6 @@ export const MyEducation = [
     desc: "PMAS - Arid Agriculture University Rawalpindi, Pakistan",
     className: "md:col-span-2",
     thumbnail: "/pmas.png",
-  },
-  {
-    id: 3,
-    title: "Advanced SAR Analysis and AI Applications",
-    subtitle: "(29 Oct 2023 - 29 Dec 2023)",
-    desc: "Galaxy Space, Beijing, China",
-    className: "md:col-span-2",
-    thumbnail: "/galaxy.png",
   },
 ];
 
