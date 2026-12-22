@@ -74,9 +74,9 @@ const RecentProjects = () => {
         Selected <span className="text-purple">research &amp; projects</span>
       </h1>
       <p className="text-center text-white-200 text-sm md:text-base mt-3 max-w-2xl mx-auto">
-        Explore 17 geospatial, GeoAI, hydrological modeling, and Web GIS case
+        Explore 14  GeoAI & Deep Learning, Hydrology & Hazards, Urban & Climate, Web GIS & Spatial Modelling case
         studies. Click any project card to inspect full-resolution maps,
-        datasets, and methodology.
+        datasets and methodology.
       </p>
 
       {/* Search & Category Filter Bar */}
