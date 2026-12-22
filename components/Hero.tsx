@@ -39,7 +39,7 @@ const Hero = () => {
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
               </span>
               <h1 className="uppercase tracking-widest text-xs font-semibold text-blue-100">
-                Muhammad Ali Awan · GIS - CAD - RS Specialist &amp; Spatial Data Scientist
+                Muhammad Ali Awan | GIS Specialist &amp; Spatial Data Scientist
               </h1>
             </div>
 
