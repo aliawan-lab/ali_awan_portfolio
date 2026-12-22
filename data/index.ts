@@ -143,7 +143,7 @@ export const projects = [
   {
     id: 8,
     title: "Modelling Deforestation Trends & Socio-economic drivers (ANN)",
-    des: "Landsat  imagery (2010–2020) for LULC classification and NDVI-based forest cover extraction, ANN-based LULC prediction using the MOLUSCE plugin to forecast 2030 forest cover dynamics, socio economic survey lead to identify most and least affective driver of deforestation.",
+    des: "Landsat  imagery (2010–2020) for LULC classification and NDVI-based forest cover extraction, ANN-based LULC prediction using the MOLUSCE plugin to forecast 2030 forest cover dynamics, socio economic survey lead to identify most and least influential driver of deforestation.",
     category: "GeoAI & Deep Learning" as ProjectCategory,
     featured: false,
     metrics: ["89.6% Test Accuracy", "Molusce Plugin", "Landsat"],

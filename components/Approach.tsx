@@ -39,7 +39,7 @@ const Approach = () => {
         <Card
           title="Geodatabase Management for Web GIS Applications"
           icon={<AceternityIcon order="Geodatabase Management" />}
-          des="Geodatabase Design, , Quality Control, Database Maintenance, Data Synchronization, Topology Management."
+          des="Geodatabase Design, Quality Control, Database Maintenance, Data Synchronization, Topology Management."
         >
           <CanvasRevealEffect
             animationSpeed={3}
