@@ -43,7 +43,7 @@ export const gridItems = [
   },
   {
     id: 4,
-    title: "Earth Science, Remote Sensing and GIS Development",
+    title: "GIS Project Management & Multidisciplinary Coordination",
     description: "",
     className: "lg:col-span-2 md:col-span-3 md:row-span-1",
     imgClassName: "",
