@@ -13,7 +13,7 @@ export const gridItems = [
   {
     id: 1,
     title:
-      "Ability and desire to explore hidden treasures of earth, learn new skills and improve existing ones",
+      "6+ years of professional experience in GIS, Geospatial Analytics, Infrastructure and Utility Mapping, delivering advanced geospatial solutions across Government and Consultancy projects in Pakistan and Saudi Arabia.",
     description: "",
     className: "lg:col-span-3 md:col-span-6 md:row-span-4 lg:min-h-[60vh]",
     imgClassName: "w-full h-full",
