@@ -512,7 +512,7 @@ export const companies = [
 export const MyEducation = [
   {
     id: 3,
-    title: "SAR Image Intepretation, Data Fusion and AI Applications",
+    title: "SAR Image Interpretation, Data Fusion and AI Applications",
     subtitle: "(29 Oct 2023 - 29 Dec 2023)",
     desc: "Galaxy Space, Beijing, China",
     className: "md:col-span-2",
