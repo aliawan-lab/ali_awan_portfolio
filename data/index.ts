@@ -53,7 +53,7 @@ export const gridItems = [
   },
   {
     id: 5,
-    title: "Passionate about Geospatial Innovation & Infrastructure Mapping",
+    title: "**Delivering Client Focused Infrastructure & Utility Mapping Through Advanced Programming and AI**",
     description: "The Inside Scoop",
     className: "md:col-span-3 md:row-span-2",
     imgClassName: "absolute right-0 bottom-0 md:w-96 w-60",
